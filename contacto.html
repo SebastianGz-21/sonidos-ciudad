@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contacto - Sonidos de la Ciudad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="img/favicon.ico">
+</head>
+<body>
+    <header>
+        <img src="img/logo.png" alt="Logo de Sonidos de la Ciudad - Festival de música" class="logo">
+        <h1>Sonidos de la Ciudad</h1>
+        <h2>Edición Santiago del Estero</h2>
+    </header>
+    
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+            <li><a href="artistas.html"><i class="fas fa-users"></i> Artistas</a></li>
+            <li><a href="cronograma.html"><i class="fas fa-calendar-alt"></i> Cronograma</a></li>
+            <li><a href="entradas.html"><i class="fas fa-ticket-alt"></i> Entradas</a></li>
+            <li><a href="ubicacion.html"><i class="fas fa-map-marker-alt"></i> Ubicación</a></li>
+            <li><a href="contacto.html" aria-current="page"><i class="fas fa-envelope"></i> Contacto</a></li>
+        </ul>
+    </nav>
+    
+    <main>
+        <h2 class="titulo-seccion">Contacto</h2>
+        
+        <section class="formulario-contacto">
+            <form action="#" method="post">
+                <div class="form-group">
+                    <label for="nombre">Nombre completo: <span class="sr-only">(campo requerido)</span></label>
+                    <input type="text" id="nombre" name="nombre" required class="form-input" placeholder="Ingrese su nombre completo">
+                </div>
+                
+                <div class="form-group">
+                    <label for="email">Correo electrónico: <span class="sr-only">(campo requerido)</span></label>
+                    <input type="email" id="email" name="email" required class="form-input" placeholder="ejemplo@email.com">
+                </div>
+                
+                <div class="form-group">
+                    <label for="telefono">Teléfono (opcional):</label>
+                    <input type="tel" id="telefono" name="telefono" class="form-input" placeholder="+54 385 1234567">
+                </div>
+                
+                <div class="form-group">
+                    <label for="asunto">Motivo de contacto:</label>
+                    <select id="asunto" name="asunto" class="form-input">
+                        <option value="general">Información general</option>
+                        <option value="prensa">Prensa y medios</option>
+                        <option value="sponsors">Sponsoreo/Patrocinios</option>
+                        <option value="voluntariado">Voluntariado</option>
+                        <option value="otros">Otros</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="mensaje">Mensaje: <span class="sr-only">(campo requerido)</span></label>
+                    <textarea id="mensaje" name="mensaje" rows="6" required class="form-input" placeholder="Escriba su mensaje aquí..."></textarea>
+                </div>
+                
+                <div class="form-buttons">
+                    <button type="submit" class="btn-submit"><i class="fas fa-paper-plane"></i> Enviar mensaje</button>
+                    <button type="reset" class="btn-reset"><i class="fas fa-eraser"></i> Limpiar formulario</button>
+                </div>
+            </form>
+        </section>
+        
+        <section class="otros-contactos">
+            <h3>Otras vías de comunicación</h3>
+            <ul>
+                <li><strong><i class="fas fa-envelope"></i> Email:</strong> <a href="mailto:info@sonidosciudad.com.ar">info@sonidosciudad.com.ar</a></li>
+                <li><strong><i class="fas fa-phone"></i> Teléfono:</strong> (385) 422-1234</li>
+                <li><strong><i class="fas fa-hashtag"></i> Redes Sociales:</strong> @sonidosciudadSDE</li>
+            </ul>
+        </section>
+    </main>
+    
+    <footer>
+        <div class="footer-content">
+            <div class="redes-footer">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p>&copy; 2025 Sonidos de la Ciudad - Edición Santiago del Estero</p>
+        </div>
+    </footer>
+    
+    <script src="js/script.js"></script>
+</body>
+</html>

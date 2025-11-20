@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Entradas - Sonidos de la Ciudad</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Raleway:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="icon" href="img/favicon.ico">
+</head>
+
+<body>
+    <header>
+        <img src="img/logo.png" alt="Logo de Sonidos de la Ciudad - Festival de música" class="logo">
+        <h1>Sonidos de la Ciudad</h1>
+        <h2>Edición Santiago del Estero</h2>
+    </header>
+
+    <nav aria-label="Navegación principal">
+        <ul>
+            <li><a href="index.html"><i class="fas fa-home"></i> Inicio</a></li>
+            <li><a href="artistas.html"><i class="fas fa-users"></i> Artistas</a></li>
+            <li><a href="cronograma.html"><i class="fas fa-calendar-alt"></i> Cronograma</a></li>
+            <li><a href="entradas.html" aria-current="page"><i class="fas fa-ticket-alt"></i> Entradas</a></li>
+            <li><a href="ubicacion.html"><i class="fas fa-map-marker-alt"></i> Ubicación</a></li>
+            <li><a href="contacto.html"><i class="fas fa-envelope"></i> Contacto</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <h2 class="titulo-seccion">Opciones de Entrada</h2>
+
+        <section class="tipos-entrada">
+            <table>
+                <thead>
+                    <tr>
+                        <th>Tipo</th>
+                        <th>Precio Normal</th>
+                        <th>Precio con Donación*</th>
+                        <th>Beneficios</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>1 Día General</td>
+                        <td>$8.000</td>
+                        <td>$5.500</td>
+                        <td>Acceso a todos los escenarios por un día</td>
+                    </tr>
+                    <tr>
+                        <td>Abono 3 Días</td>
+                        <td>$20.000</td>
+                        <td>$15.000</td>
+                        <td>Acceso completo + merchandising exclusivo</td>
+                    </tr>
+                    <tr>
+                        <td>Pase VIP</td>
+                        <td>$30.000</td>
+                        <td>$25.000</td>
+                        <td>Zona preferencial + meet & greet + estacionamiento</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="donacion-info">
+                <p>* Precio especial presentando 2kg de alimentos no perecederos en la entrada.
+                    <br>Las donaciones serán entregadas al Banco de Alimentos Santiago del Estero.
+                </p>
+                <div class="imagen-donacion-container">
+                    <img src="img/banco-alimentos.jpeg" alt="Banco de Alimentos Santiago del Estero recibiendo donaciones">
+                </div>
+            </div>
+        </section>
+
+        <section class="compra-entradas">
+            <h3>¿Cómo comprar?</h3>
+            <ol>
+                <li>
+                    <a href="https://www.entradas.santiagodelestero.gov.ar" target="_blank" rel="noopener noreferrer">
+                        <i class="fas fa-external-link-alt"></i> Nuestra plataforma oficial
+                    </a>
+                </li>
+                <li>Para acceder al descuento por donación, presenta los alimentos al ingresar al evento</li>
+                <li>Recibirás un voucher canjeable por la diferencia en efectivo</li>
+            </ol>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="redes-footer">
+                <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+            </div>
+            <p>&copy; <span id="current-year"></span> Sonidos de la Ciudad - Edición Santiago del Estero</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
